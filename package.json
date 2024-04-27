@@ -1,0 +1,24 @@
+{
+  "name": "dec",
+  "version": "1.0.0",
+  "description": "script for creating server with specific experiment/experiments",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "usage": "node index.js",
+    "list": "node index.js list",
+    "create": "node index.js create",
+    "multiple": "node index.js multiple",
+    "transfer": "node index.js ownership",
+    "leave": "node index.js leave",
+    "delete": "node index.js remove"
+  },
+  "keywords": [],
+  "author": "naftusdev",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.4.0",
+    "dotenv": "^16.3.1",
+    "murmurhash3js": "^3.0.1"
+  }
+}

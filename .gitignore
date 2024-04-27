@@ -1,0 +1,6 @@
+.env
+node_modules
+index.js.bak
+package-lock.json
+notes.txt
+.idea
